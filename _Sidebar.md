@@ -1,7 +1,5 @@
 [Building](Building)
 
-[Colors](Colors)
-
 # APIs
 [Battery](Battery-API)
 
@@ -18,5 +16,8 @@
 [Vita2d](Vita2d)
 
 [Misc Functions](Misc-Functions)
+
+[Colors](Colors)
+
 # Tools
 [VitaFM](VitaFM)
