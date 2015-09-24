@@ -1,4 +1,5 @@
 [Building](Building)
+
 [Colors](Colors)
 
 # APIs
@@ -15,6 +16,7 @@
 [UVLoader](UVLoader-API)
 
 [Vita2d](Vita2d)
+
 [Misc Functions](Misc-Functions)
 # Tools
 [VitaFM](VitaFM)
