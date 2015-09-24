@@ -1,14 +1,20 @@
+[Building](Building)
+[Colors](Colors)
+
 # APIs
 [Battery](Battery-API)
 
-[FS](FS API)
+[FS](FS-API)
 
-[Hash](Hash API)
+[Hash](Hash-API)
 
-[HTTP](HTTP API)
+[HTTP](HTTP-API)
 
-[Input](Input API)
+[Input](Input-API)
 
-[UVLoader](UVLoader API)
+[UVLoader](UVLoader-API)
 
 [Vita2d](Vita2d)
+[Misc Functions](Misc-Functions)
+# Tools
+[VitaFM](VitaFM)
