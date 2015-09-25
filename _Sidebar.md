@@ -13,6 +13,8 @@
 
 [Input](Input-API)
 
+[Touch](Touch-API)
+
 [UI](UI-API)
 
 [UVLoader](UVLoader-API)
