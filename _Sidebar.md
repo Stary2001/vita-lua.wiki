@@ -1,6 +1,8 @@
 [Building](Building)
 
 # APIs
+[Audio](Audio-API)
+
 [Battery](Battery-API)
 
 [FS](FS-API)
@@ -10,6 +12,8 @@
 [HTTP](HTTP-API)
 
 [Input](Input-API)
+
+[UI](UI-API)
 
 [UVLoader](UVLoader-API)
 
@@ -21,3 +25,4 @@
 
 # Tools
 [VitaFM](VitaFM)
+[LuaPlayer Shim](LuaPlayer-Shim)
