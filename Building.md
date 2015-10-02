@@ -1,5 +1,5 @@
 # Special Prerequisites
-Download the latest stable LuaJIT from http://luajit.org/download.html , then apply the [patch](https://github.com/Stary2001/vita-luajit). run ```make && make install``` to build and install LuaJIT.
+Download the latest stable LuaJIT from http://luajit.org/download.html , then apply the [patch](https://github.com/Stary2001/vita-luajit), build LuaJIT like in the README.
 
 Clone PhysFS from [here](https://github.com/Stary2001/vita-physfs) - see the readme for building instructions.
 
