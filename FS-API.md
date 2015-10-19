@@ -27,6 +27,7 @@ Returns whether `path` is a link to something or not.
 Changes the current directory to `path`.
 
 ## `fs.is_relative(path)`
+## `physfs.is_relative(path)`
 Returns whether `path` is a relative path or not.
 
 # PhysFS Specific
