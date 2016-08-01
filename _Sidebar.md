@@ -17,8 +17,6 @@
 
 [UI](UI-API)
 
-[UVLoader](UVLoader-API)
-
 [Vita2d](Vita2d)
 
 [Misc Functions](Misc-Functions)
